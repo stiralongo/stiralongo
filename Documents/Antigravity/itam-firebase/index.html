@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ITAM Firebase App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>ITAM Firebase App</h1>
+    </header>
+
+    <main>
+      <section id="auth-section">
+        <h2>Sign In</h2>
+        <input type="email" id="email" placeholder="Email" />
+        <input type="password" id="password" placeholder="Password" />
+        <button id="login-btn">Login</button>
+        <button id="signup-btn">Sign Up</button>
+        <button id="logout-btn" style="display:none;">Logout</button>
+        <p id="auth-status"></p>
+      </section>
+
+      <section id="data-section" style="display:none;">
+        <h2>Data</h2>
+        <input type="text" id="item-input" placeholder="Enter item..." />
+        <button id="add-btn">Add Item</button>
+        <ul id="items-list"></ul>
+      </section>
+    </main>
+  </div>
+
+  <!-- Firebase SDK -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
